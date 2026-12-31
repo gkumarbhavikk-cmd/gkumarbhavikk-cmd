@@ -1,5 +1,45 @@
 # 💫 About Me:
-Student/Founder| AI & Full-Stack Development<br>I build AI-powered applications, interactive web products, and full-stack software solutions. I enjoy exploring emerging technologies, solving practical problems, and turning ideas into functional products.<br><br>Projects<br>SpeakFlow – AI-powered public-speaking practice platform featuring voice recording, speech analysis, and delivery feedback.<br>HireForge (In Progress) – AI-powered resume builder designed to help candidates create stronger job applications.<br>CupidMash – Interactive virtual dating experience featuring couple games, compatibility scoring, and personalized interactions.<br>Nexora – Collaborative project management platform for managing teams, tasks, projects, and workflows.<br>Knowdex – AI-powered document intelligence platform that enables users to query documents and retrieve relevant information.<br>Vaultix – Cloud-based file management platform featuring file uploads, organization, sharing, and access management.<br>PulseGrid – Infrastructure monitoring platform for tracking application performance, system metrics, and operational health.<br>Requestly – API testing and management platform for developers to create requests, inspect responses, and organize API collections.<br>Areas of Interest<br>Artificial Intelligence & LLM Applications<br>AI Agents & Automation<br>Speech Recognition & Speech Analysis<br>Retrieval-Augmented Generation (RAG)<br>Full-Stack Web Development<br>Backend Engineering & API Development<br>Cloud Infrastructure<br>Developer Tools & Software Systems<br>Development Philosophy<br>Build practical solutions, experiment with emerging technologies, and continuously improve through hands-on engineering .
+# Student Developer | AI & Full-Stack Development
+
+I build AI-powered applications, interactive web products, and full-stack software solutions. My interests include emerging technologies, practical problem-solving, and transforming ideas into functional digital products.
+
+## Featured Projects
+
+**SpeakFlow**  
+AI-powered public-speaking practice platform featuring voice recording, speech analysis, and delivery feedback.
+
+**HireForge** *(In Progress)*  
+AI-powered resume builder designed to help candidates create stronger and more effective job applications.
+
+**CupidMash**  
+Interactive virtual dating experience featuring couple games, compatibility scoring, and personalized interactions.
+
+**Nexora**  
+Collaborative project management platform designed to streamline team coordination, task management, and project workflows.
+
+**Knowdex**  
+AI-powered document intelligence platform that enables users to query documents and retrieve relevant information.
+
+**PulseGrid**  
+Infrastructure monitoring platform for tracking application performance, system metrics, and operational health.
+
+**Requestly**  
+API testing and management platform that enables developers to create requests, inspect responses, and organize API collections.
+
+## Technical Interests
+
+- Artificial Intelligence & LLM Applications
+- AI Agents & Automation
+- Speech Recognition & Speech Analysis
+- Retrieval-Augmented Generation (RAG)
+- Full-Stack Web Development
+- Backend Engineering & API Development
+- Cloud Infrastructure
+- Developer Tools & Software Systems
+
+## Development Philosophy
+
+Build practical solutions, experiment with emerging technologies, and continuously improve through hands-on engineering and real-world projects.
 
 
 ## 🌐 Socials:
