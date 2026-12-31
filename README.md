@@ -1,11 +1,11 @@
 # 💫 About Me:
 # Student Developer | AI & Full-Stack Development
 
-I build AI-powered applications, interactive web products, and full-stack software solutions. My interests include emerging technologies, practical problem-solving, and transforming ideas into functional digital products.
+I build AI-powered applications, interactive web products, and full-stack software solutions. I enjoy exploring emerging technologies, solving practical problems, and transforming ideas into functional digital products.
 
 ## Featured Projects
 
-**SpeakFlow**  
+**Speakable**  
 AI-powered public-speaking practice platform featuring voice recording, speech analysis, and delivery feedback.
 
 **HireForge** *(In Progress)*  
@@ -14,17 +14,20 @@ AI-powered resume builder designed to help candidates create stronger and more e
 **CupidMash**  
 Interactive virtual dating experience featuring couple games, compatibility scoring, and personalized interactions.
 
-**Nexora**  
-Collaborative project management platform designed to streamline team coordination, task management, and project workflows.
+**Cohesivra**  
+Collaborative project management platform for managing teams, tasks, projects, and workflows.
 
-**Knowdex**  
+**Inquirith**  
 AI-powered document intelligence platform that enables users to query documents and retrieve relevant information.
 
-**PulseGrid**  
+**Filoraq**  
+Cloud-based file management platform featuring file uploads, organization, sharing, and access management.
+
+**Opsenith**  
 Infrastructure monitoring platform for tracking application performance, system metrics, and operational health.
 
-**Requestly**  
-API testing and management platform that enables developers to create requests, inspect responses, and organize API collections.
+**Apicinder**  
+API testing and management platform for developers to create requests, inspect responses, and organize API collections.
 
 ## Technical Interests
 
