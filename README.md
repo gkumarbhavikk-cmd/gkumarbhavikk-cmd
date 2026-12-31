@@ -1,41 +1,21 @@
-💫 About Me:
-Student/Founder| AI & Full-Stack Development
-I build AI-powered applications, interactive web products, and full-stack software solutions. I enjoy exploring emerging technologies, solving practical problems, and turning ideas into functional products.
-
-Projects
-SpeakFlow – AI-powered public-speaking practice platform featuring voice recording, speech analysis, and delivery feedback.
-HireForge (In Progress) – AI-powered resume builder designed to help candidates create stronger job applications.
-CupidMash – Interactive virtual dating experience featuring couple games, compatibility scoring, and personalized interactions.
-Nexora – Collaborative project management platform for managing teams, tasks, projects, and workflows.
-Knowdex – AI-powered document intelligence platform that enables users to query documents and retrieve relevant information.
-Vaultix – Cloud-based file management platform featuring file uploads, organization, sharing, and access management.
-PulseGrid – Infrastructure monitoring platform for tracking application performance, system metrics, and operational health.
-Requestly – API testing and management platform for developers to create requests, inspect responses, and organize API collections.
-Areas of Interest
-Artificial Intelligence & LLM Applications
-AI Agents & Automation
-Speech Recognition & Speech Analysis
-Retrieval-Augmented Generation (RAG)
-Full-Stack Web Development
-Backend Engineering & API Development
-Cloud Infrastructure
-Developer Tools & Software Systems
-Development Philosophy
-Build practical solutions, experiment with emerging technologies, and continuously improve through hands-on engineering .
-
-🌐 Socials:
-[Mastodon](https://mastodon.social/@Bhavikk G Kumar) email
-
-💻 Tech Stack:
-C C# C++ Crystal Java HTML5 Rust TypeScript AWS Cloudflare Vercel Firebase Netlify Bun FastAPI Next JS NodeJS P5js React Vite Supabase Canva Figma Sketch Adobe Photoshop Notion Epic Games Riot Games PlayStation Network Steam EA XFCE Trello Uber
-
-📊 GitHub Stats:
+# 💫 About Me:
+Student/Founder| AI & Full-Stack Development<br>I build AI-powered applications, interactive web products, and full-stack software solutions. I enjoy exploring emerging technologies, solving practical problems, and turning ideas into functional products.<br><br>Projects<br>SpeakFlow – AI-powered public-speaking practice platform featuring voice recording, speech analysis, and delivery feedback.<br>HireForge (In Progress) – AI-powered resume builder designed to help candidates create stronger job applications.<br>CupidMash – Interactive virtual dating experience featuring couple games, compatibility scoring, and personalized interactions.<br>Nexora – Collaborative project management platform for managing teams, tasks, projects, and workflows.<br>Knowdex – AI-powered document intelligence platform that enables users to query documents and retrieve relevant information.<br>Vaultix – Cloud-based file management platform featuring file uploads, organization, sharing, and access management.<br>PulseGrid – Infrastructure monitoring platform for tracking application performance, system metrics, and operational health.<br>Requestly – API testing and management platform for developers to create requests, inspect responses, and organize API collections.<br>Areas of Interest<br>Artificial Intelligence & LLM Applications<br>AI Agents & Automation<br>Speech Recognition & Speech Analysis<br>Retrieval-Augmented Generation (RAG)<br>Full-Stack Web Development<br>Backend Engineering & API Development<br>Cloud Infrastructure<br>Developer Tools & Software Systems<br>Development Philosophy<br>Build practical solutions, experiment with emerging technologies, and continuously improve through hands-on engineering .
 
 
+## 🌐 Socials:
+[![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Bhavikk G Kumar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bhavikkmails@gmail.com) 
 
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Crystal](https://img.shields.io/badge/crystal-%23000000.svg?style=for-the-badge&logo=crystal&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![P5js](https://img.shields.io/badge/p5.js-ED225D?style=for-the-badge&logo=p5.js&logoColor=FFFFFF) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![PlayStation Network](https://img.shields.io/badge/PSN-%230070D1.svg?style=for-the-badge&logo=Playstation&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white) ![XFCE](https://img.shields.io/badge/XFCE-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Uber](https://img.shields.io/badge/Uber-%23000000.svg?style=for-the-badge&logo=Uber&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=gkumarbhavikk-cmd&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=gkumarbhavikk-cmd&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=gkumarbhavikk-cmd&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=gkumarbhavikk-cmd&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
+---
+[![](https://komarev.com/ghpvc/?username=gkumarbhavikk-cmd&icon=0&color=0)](https://visitcount.itsvg.in)
 
-🏆 GitHub Trophies
-
-
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
